@@ -56,8 +56,8 @@ This project was created as part of my **UI/UX Design learning journey**, where 
 
 ---
 
-<img width="2000" height="1500" alt="Mockup Scene 5" src="https://github.com/user-attachments/assets/7cc9b32a-3051-4441-8bb8-91174056a40a" />
-<img width="2000" height="1500" alt="Mockup 14" src="https://github.com/user-attachments/assets/25f69c1d-f749-4208-b3ee-7d0f760e8f52" />
+<img width="2000" height="1500" alt="Mockup 18" src="https://github.com/user-attachments/assets/0945f236-9d31-45eb-9102-184abe7bf6d6" />
+
 
 Design link:https://www.figma.com/design/snUXsjYmzP4Ei0Nje1ABkA/Adventure-trek--travel?node-id=0-1&t=lMEfde1rUMVdYnqp-1
 prototype link:https://www.figma.com/proto/snUXsjYmzP4Ei0Nje1ABkA/Adventure-trek--travel?node-id=1-2&p=f&viewport=-53%2C228%2C0.09&t=UXlA3j7dBi6rKrpQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1
